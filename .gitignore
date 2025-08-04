@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+wandb/
+unet_100m_tests_idtest/
+unet_100m_tests_idtrain/
+checkpoints/
